@@ -3,8 +3,6 @@
 
 ### Software Engineer | Full-Stack Developer | DevOps & Cloud Infrastructure
 
-I'm a Software Engineer focused on building scalable, reliable, and business-driven digital solutions.
-
 I work across full-stack development, backend architecture, databases, and production infrastructure — turning complex problems into practical software that delivers real value.
 
 <p align="center">
@@ -128,38 +126,10 @@ I'm continuously improving my engineering skills by working on real-world projec
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdimalik-Saed-Elmi&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Abdimalik-Saed-Elmi&theme=dark&hide_border=false" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdimalik-Saed-Elmi&theme=dark&hide_border=false&layout=compact" alt="Top Languages" />
-</p>
-
-### 🔝 Top Contributed Repositories
-
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Abdimalik-Saed-Elmi&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" />
-</p>
-
----
-
 ## 🐍 GitHub Activity Snake
 
 <p align="center">
   <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Abdimalik-Saed-Elmi&icon=0&color=0" alt="Profile Visitors" />
 </p>
 
 ---
