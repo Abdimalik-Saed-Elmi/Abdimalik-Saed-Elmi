@@ -142,6 +142,16 @@ Feel free to reach out through my social platforms or email:
 
 📧 **abdimaliksaedelmi@gmail.com**
 
+
+---
+
+## © Copyright
+
+© 2026 **Abdimalik Said Elmi**. All rights reserved.
+
+This profile README and its original content are my intellectual property. Unauthorized copying, reproduction, modification, or redistribution without prior permission is prohibited.
+
+
 <p align="center">
   <b>Thanks for visiting my profile! ⭐</b>
 </p>
