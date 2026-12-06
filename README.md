@@ -1,16 +1,14 @@
 
 # Hi, I'm Abdimalik Said Elmi 👋
 
-### Software Engineer | Full-Stack Developer | Tech Enthusiast
+### Software Engineer | Full-Stack Developer | DevOps & Cloud Infrastructure
 
-I'm a Software Engineer passionate about building scalable, reliable, and business-focused digital solutions.
+I'm a Software Engineer focused on building scalable, reliable, and business-driven digital solutions.
 
-With a background in Full-Stack Development, I work across frontend, backend, databases, and deployment infrastructure. My journey has evolved from building MERN stack applications to designing modern backend systems, working with relational databases, and deploying applications to production environments.
-
-I believe software engineering is more than writing code — it's about understanding problems, designing solutions, and building technology that creates real value.
+I work across full-stack development, backend architecture, databases, and production infrastructure — turning complex problems into practical software that delivers real value.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&width=650&lines=Software+Engineer;Full-Stack+Developer;Building+with+Next.js+%26+TypeScript;Backend+Engineering+with+NestJS;Python+Developer;Exploring+AI+Engineering" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=F97316&center=true&vCenter=true&width=750&lines=Software+Engineer;Full-Stack+Developer;Building+Scalable+Digital+Solutions;Next.js+%7C+NestJS+%7C+Python;Exploring+AI+Engineering" alt="Software Engineer | Full-Stack Developer | AI Engineering" />
 </p>
 
 ---
