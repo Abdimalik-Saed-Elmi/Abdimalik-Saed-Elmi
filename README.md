@@ -8,7 +8,7 @@ I'm a Software Engineer focused on building scalable, reliable, and business-dri
 I work across full-stack development, backend architecture, databases, and production infrastructure — turning complex problems into practical software that delivers real value.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=F97316&center=true&vCenter=true&width=750&lines=Software+Engineer;Full-Stack+Developer;Building+Scalable+Digital+Solutions;Next.js+%7C+NestJS+%7C+Python;Exploring+AI+Engineering" alt="Software Engineer | Full-Stack Developer | AI Engineering" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1200&color=F97316&center=true&vCenter=true&width=750&lines=Software+Engineer;Full-Stack+Developer;Building+Scalable+Digital+Solutions;Next.js+%7C+NestJS+%7C+PostgreSQL;Exploring+AI+Engineering" alt="Software Engineer | Full-Stack Developer | AI Engineering" />
 </p>
 
 ---
